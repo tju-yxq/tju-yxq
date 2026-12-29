@@ -36,7 +36,6 @@
 ## 🎓 Academic Experience
 
 - 🏫 **Visiting Student** · Zhongguancun Academy, Beijing (北京中关村学院) — *Jul 2026 – Sep 2026*
-- 🔬 **Research Assistant** · Tsinghua Shenzhen International Graduate School (清华大学深圳国际研究生院) — *May 2026 – Present*
 - 📡 **Research Intern (online)** · China Mobile — personalized LLM safety & trustworthy alignment — *concluded Mar 2026*
 
 ---
